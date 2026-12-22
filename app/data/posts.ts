@@ -56,7 +56,7 @@ export const posts: Post[] = [
   },
   {
   slug: "prep-42-berlin-piscine-2025",
-  title: "Preparing for 42 Berlin — Piscine",
+  title: "Preparing for 42 Berlin — Piscine!!",
   dateISO: "2025-09-20",
   type: "milestone",
   location: "Berlin, DE",
