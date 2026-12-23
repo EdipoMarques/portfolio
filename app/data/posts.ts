@@ -98,6 +98,7 @@ export const posts: Post[] = [
     excerpt: "A new chapter: I’ve started a new role as Bar Manager.",
     location: "Berlin, DE",
     type: "milestone",
+    image: "/posts/imagesA&O.jpg",
     tags: ["Career", "Leadership", "Hospitality"],
     content: [
       "I’m happy to share that I’ve started a new role as Bar Manager.",
