@@ -94,7 +94,7 @@ export const posts: Post[] = [
   {
     slug: "bar-manager-2026",
     title: "Starting my new role as Bar Manager",
-    dateISO: "2026-12-24",
+    dateISO: "January 2026",
     excerpt: "A new chapter: I’ve started a new role as Bar Manager.",
     location: "Berlin, DE",
     type: "milestone",
