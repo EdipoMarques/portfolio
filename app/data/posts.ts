@@ -90,6 +90,22 @@ export const posts: Post[] = [
     "Built with Next.js and TypeScript, styled with Tailwind, deployed on Vercel.",
     "I’ll keep it current as new work ships."
   ]
+},
+  {
+    slug: "bar-manager-2026",
+    title: "Starting my new role as Bar Manager",
+    dateISO: "2026-12-24",
+    excerpt: "A new chapter: I’ve started a new role as Bar Manager.",
+    location: "Berlin, DE",
+    type: "milestone",
+    tags: ["Career", "Leadership", "Hospitality"],
+    content: [
+      "I’m happy to share that I’ve started a new role as Bar Manager.",
+      "My former director invited me to take this position, and I accepted. I saw it as a chance to grow and take the next step in my journey.",
+      "Together with two colleagues, who are Front Office Managers, I’m responsible for the daily operations of the hostel. I work in hospitality and deal directly with our guests.",
+      "This role helps me improve my leadership and teamwork skills. I work with different people from different departments, and I solve problems every day. Working with people also teaches me how to deal with them better.",
+      "I’m excited for this new chapter!"
+  ]
 }
 
 ];
