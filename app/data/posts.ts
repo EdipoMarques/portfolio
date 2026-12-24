@@ -107,6 +107,22 @@ export const posts: Post[] = [
       "This role helps me improve my leadership and teamwork skills. I work with different people from different departments, and I solve problems every day. Working with people also teaches me how to deal with them better.",
       "I’m excited for this new chapter!"
   ]
+},
+  {
+    slug: "christmas-break-2026",
+    title: "Christmas Break 🎄",
+    dateISO: "2026-12-21",
+    excerpt: "A time to slow down, reflect on 2026 and set new plans for 2027.",
+    location: "Berlin, DE",
+    type: "update",
+    tags: ["Reflection", "Goals", "2027"],
+    content: [
+      "It’s Christmas break, a time to slow down and relax.",
+      "It’s also a moment to reflect on 2026, look at what I’ve done, and celebrate what I’ve already achieved.",
+      "Now it’s time to set new plans for 2027. I want to improve my goals and adjust my route, so next year can also be full of new achievements and celebrations.",
+      "I also shared a post about this on LinkedIn.",
+      "Happy holidays, and see you in 2027!"
+  ]
 }
 
 ];
