@@ -105,7 +105,7 @@ export const posts: Post[] = [
       "My former director invited me to take this position, and I accepted. I saw it as a chance to grow and take the next step in my journey.",
       "Together with two colleagues, who are Front Office Managers, I’m responsible for the daily operations of the hostel. I work in hospitality and deal directly with our guests.",
       "This role helps me improve my leadership and teamwork skills. I work with different people from different departments, and I solve problems every day. Working with people also teaches me how to deal with them better.",
-      "I’m excited for this new chapter!"
+      "I am excited for this new chapter!"
   ]
 },
   {
