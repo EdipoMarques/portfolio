@@ -12,7 +12,7 @@ It showcases my work (**Projects**), short updates (**Posts**), my timeline (**M
 - **Projects** with search, tag filters, and individual detail pages
 - **Posts** (short updates/news) with images, tags, and dedicated pages
 - **My Journey**: timeline of milestones (education, talks, awards, moves, etc.)
-- **About**: concise bio, **Experience**, **Education**, downloadable **Résumé**, and **Hobbies**
+- **About**: concise bio, **Experience**, **Education**, CV available on request, and **Hobbies**
 - **Simple, file-based content** (edit files in `app/data/`) — no external CMS
 - **Deployed on Vercel**; optimized for performance and developer experience
 
@@ -20,8 +20,7 @@ It showcases my work (**Projects**), short updates (**Posts**), my timeline (**M
 
 ## 🔗 Live / Demo
 
-- **Production:** _add your public URL here_ (e.g., `https://edipomarques.io`)
-- _Optional:_ add a few screenshots of **Home**, **Projects**, **Post detail**, **My Journey**, **About**
+- **Production:** https://edipomarques.io
 
 ---
 
@@ -35,7 +34,7 @@ It showcases my work (**Projects**), short updates (**Posts**), my timeline (**M
 | Posts        | `/posts`          | List of updates/news with excerpt                                         |
 | Post page    | `/posts/[slug]`   | Title, date/location, cover image, content, tags                          |
 | My Journey   | `/my-journey`     | Timeline ordered by date                                                  |
-| About        | `/about`          | Bio, Experience, Education, Résumé download, Hobbies                      |
+| About        | `/about`          | Bio, Experience, Education, CV on request, Hobbies                        |
 | Contact      | `/contact`        | Email and social links                                                    |
 
 ---
@@ -58,7 +57,7 @@ It showcases my work (**Projects**), short updates (**Posts**), my timeline (**M
 - `app/projects` & `app/posts` — list pages and **dynamic detail routes**  
 - `app/my-journey` — timeline page  
 - `app/about` — bio, experience, education, résumé download, hobbies  
-- `public` — images (`projects/`, `posts/`), profile picture, résumé (`resume.pdf`)
+- `public` — images (`projects/`, `posts/`), profile picture, certificate PDFs (`certs/`)
 
 ---
 
@@ -71,7 +70,7 @@ It showcases my work (**Projects**), short updates (**Posts**), my timeline (**M
 - **`education.ts`** — degrees and institutions (institution, degree, period, location, highlights).
 - **`hobbies.ts`** — emoji + name + description cards.
 - **`profile.ts`** — languages & levels, hard skills, soft skills, external links (LinkedIn, GitHub).
-- **Résumé:** put `resume.pdf` in `public/` so the “Download résumé” button works.
+- **CV:** not published as a public PDF; the About page links to a “CV available on request” email instead.
 - **Images:** add post images to `public/posts` and project images to `public/projects`, then reference with paths like `/posts/your-image.jpg`.
 
 ---
@@ -91,14 +90,14 @@ It showcases my work (**Projects**), short updates (**Posts**), my timeline (**M
 1. Connect the Git repository to **Vercel**.  
 2. Push to the default branch (**main**).  
 3. Vercel builds and deploys automatically.  
-4. Ensure your **`public/resume.pdf`** exists so the download link works.
+4. Check the generated **`/sitemap.xml`** and **`/robots.txt`** after deployment.
 
 ---
 
 ## 🔧 Configuration Notes
 
 - **Home featured projects:** keep your chosen projects at the top of `projects.ts` **or** add a `featured` flag and select the first two featured in Home.
-- **SEO/Open Graph:** project/post pages generate metadata dynamically; fine-tune titles, descriptions, and images per item.
+- **SEO/Open Graph:** site-wide metadata lives in `app/layout.tsx` (with `metadataBase`, Open Graph and Twitter cards); `app/sitemap.ts` and `app/robots.ts` generate the sitemap and robots rules from the data files. Project/post pages generate their own metadata.
 - **Accessibility:** components use semantic markup; keep `alt` text meaningful when adding images.
 
 ---
@@ -110,7 +109,7 @@ It showcases my work (**Projects**), short updates (**Posts**), my timeline (**M
 - **New journey item:** add to `app/data/timeline.ts`.  
 - **Languages/Skills/Links:** edit `app/data/profile.ts`.  
 - **Education:** edit `app/data/education.ts`.  
-- **Résumé:** replace `public/resume.pdf`.
+- **CV:** keep it off the public site; requests come in by email from the About page.
 
 ---
 
@@ -133,7 +132,7 @@ Please open an issue describing your idea or a pull request with context.
 
 ## 📄 License & Content
 
-- **Code:** MIT (add a `LICENSE` file if desired).  
+- **Code:** MIT.  
 - **Content (text & images):** © Édipo Marques — please do not reuse without permission.
 
 ---

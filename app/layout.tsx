@@ -13,9 +13,47 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const siteTitle =
+  "Édipo Marques — Industrial & Software Engineering, Data Analytics";
+const siteDescription =
+  "Édipo Marques is a Berlin-based industrial and software engineer working with data analytics, AI and process improvement. MSc in Software Engineering (Berlin, 2025), BSc in Industrial Engineering (Brazil, 2021), with experience building Tableau and Python dashboards for senior management.";
+
 export const metadata: Metadata = {
-  title: "Édipo | Portfolio",
-  description: "Personal portfolio of Édipo",
+  metadataBase: new URL("https://edipomarques.io"),
+  title: {
+    default: siteTitle,
+    template: "%s | Édipo Marques",
+  },
+  description: siteDescription,
+  keywords: [
+    "Édipo Marques",
+    "industrial engineering",
+    "software engineering",
+    "data analytics",
+    "process improvement",
+    "consulting",
+    "audit technology",
+    "Berlin",
+  ],
+  authors: [{ name: "Édipo Marques", url: "https://edipomarques.io" }],
+  creator: "Édipo Marques",
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    locale: "en_GB",
+    url: "/",
+    siteName: "Édipo Marques",
+    title: siteTitle,
+    description: siteDescription,
+    images: [{ url: "/profile.png", alt: "Édipo Marques" }],
+  },
+  twitter: {
+    card: "summary",
+    title: siteTitle,
+    description: siteDescription,
+    images: ["/profile.png"],
+  },
+  robots: { index: true, follow: true },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

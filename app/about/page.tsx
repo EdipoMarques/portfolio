@@ -24,35 +24,38 @@ type Academic = {
 // Seus dados
 const work: Work[] = [
   {
+    company: "a&o Hostels, Berlin Hauptbahnhof",
+    role: "Bar Manager",
+    startISO: "2026-01-01",
+    location: "Berlin, DE",
+    bullets: [
+      "Joined as a bartender in December 2024 and was promoted to bar manager in January 2026.",
+      "Lead the bar team and run bar events, communicating with the team and management in English.",
+      "Register bar sales in the system and share responsibility for the hostel’s daily operations with two front office managers.",
+    ],
+  },
+  {
     company: "SRH Hochschulen ",
     role: "Data Analyst Intern",
     startISO: "2024-05-24",
     endISO: "2024-11-24",
     location: "Berlin, DE",
     bullets: [
-      "Collaborated with teams from different departments to make sure the data was correct, give useful business insights, and help people make decisions.",
-      "Applied SQL and Python for data exploration and analysis.",
-      "Used Google Cloud Platform to work with datasets, which made the workflow 10% more efficient.",  
+      "Built Tableau and Python dashboards used by senior management to support decision-making.",
+      "Applied SQL and Python for data exploration and analysis, working with datasets in Google Cloud Platform.",
+      "Collaborated with teams from different departments on data quality and business insights.",  
     ],
   },
 ];
 
 const academic: Academic[] = [
   {
-    title: "MSc Thesis — Retrieval-Augmented Generation for Customer Support",
+    title: "MSc Thesis — Fake-News Detection with NLP + LSTM",
     year: 2025,
     link: "/posts/master-thesis-finished",
     summary:
-      "Designed and evaluated RAG pipelines to improve quality and safety in support scenarios.",
-    tags: ["NLP", "RAG", "Evaluation"],
-  },
-  {
-    title: "Fake News Detector (undergrad project)",
-    year: 2023,
-    link: "/projects/fake-news-detector",
-    summary:
-      "Experimented with feature engineering and ML classifiers for misinformation detection.",
-    tags: ["ML", "Text Classification"],
+      "Built an end-to-end NLP pipeline — text cleaning, tokenization and sequence preparation — feeding an LSTM classifier, and evaluated it on a labeled news dataset.",
+    tags: ["NLP", "LSTM", "ML Evaluation"],
   },
 ];
 
@@ -71,14 +74,14 @@ function fmtRange(startISO: string, endISO?: string) {
 }
 
 export const metadata = {
-  title: "About | Édipo Marques",
+  title: "About",
   description:
-    "About me, professional experience, academic projects and hobbies.",
+    "About Édipo Marques: industrial and software engineer in Berlin, MSc in Software Engineering, BSc in Industrial Engineering, data analytics experience and academic projects.",
 };
 
 export default function AboutPage() {
   const bio =
-    "Software Engineer holding a Master’s degree, skilled in full-stack development, building scalable web applications, and applying data concepts to projects. Now focused on leveraging new technologies to generate value, drive positive impact, and tackle real-world problems.";
+    "Industrial and software engineer based in Berlin. I hold an MSc in Software Engineering (University of Europe for Applied Sciences, 2025) and a BSc in Industrial Engineering (Federal University of Pernambuco, 2021), and I work at the intersection of data analytics, AI and process improvement — from Tableau and Python dashboards for senior management to evaluating machine-learning models. I speak Portuguese (native), English (fluent), German and Spanish (intermediate), and I am interested in consulting, audit and technology roles.";
 
   return (
     <main className="mx-auto max-w-5xl px-6 pt-20 pb-24">
@@ -216,15 +219,14 @@ export default function AboutPage() {
           <section className="mt-12">
             <h2 className="text-2xl font-semibold">CV</h2>
             <p className="mt-2 text-gray-700">
-              You can find more details in my CV.
+              My CV is available on request — just send me an email.
             </p>
             <div className="mt-3">
               <Link
-                href="/resume.pdf"
-                target="_blank"
+                href="mailto:edipomarquesl@gmail.com?subject=CV%20request"
                 className="inline-flex items-center rounded-lg border px-4 py-2 hover:bg-gray-50"
               >
-                Download CV
+                Request my CV by email
               </Link>
             </div>
           </section>

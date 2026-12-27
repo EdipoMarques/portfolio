@@ -1,9 +1,12 @@
-// app/about/page.tsx
+// app/my-journey/page.tsx
 import Image from "next/image";
 import { timeline } from "../data/timeline";
-import { hobbies } from "../data/hobbies";
 
-export const metadata = { title: "My Journey | Édipo" };
+export const metadata = {
+  title: "My Journey",
+  description:
+    "Édipo Marques’ journey: industrial engineering in Brazil, a move to Berlin, an MSc in Software Engineering, data analytics work and leadership milestones.",
+};
 
 function accentFor(category?: string) {
   // cores por categoria (ajuste à vontade)
@@ -35,7 +38,7 @@ export default function AboutPage() {
     <main className="mx-auto max-w-3xl px-6 pt-20 pb-24">
       <h1 className="text-4xl font-bold">My journey</h1>
       <p className="mt-3 text-gray-600">
-        A quick look at mYY journey, studies, work and milestones. Major events
+        A quick look at my journey — studies, work and milestones. Major events
         are highlighted; smaller events are shown as compact entries.
       </p>
 
