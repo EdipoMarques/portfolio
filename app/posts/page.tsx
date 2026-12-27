@@ -3,7 +3,11 @@ import Link from "next/link";
 import Image from "next/image";
 import { posts } from "../data/posts";
 
-export const metadata = { title: "Posts | Édipo" };
+export const metadata = {
+  title: "Posts",
+  description:
+    "News, events and milestones from Édipo Marques — studies, work, finance and technology events in Berlin.",
+};
 
 export default function PostsPage() {
   const items = [...posts].sort((a, b) => Date.parse(b.dateISO) - Date.parse(a.dateISO));

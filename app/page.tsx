@@ -15,7 +15,7 @@ export default function Home() {
         <div className="relative mx-auto h-32 w-32 overflow-hidden rounded-full shadow-lg">
           <Image
             src="/profile.png"
-            alt="My picture"
+            alt="Édipo Marques"
             fill
             className="object-cover"
             priority
@@ -23,11 +23,11 @@ export default function Home() {
         </div>
 
         <h1 className="mt-8 text-5xl font-bold tracking-tight">
-          Hi, I am Édipo :)
+          Hi, I am Édipo Marques :)
         </h1>
 
         <p className="mt-3 text-lg text-gray-600">
-          Software Engineer | Data Enthusiast | Tech Explorer
+          Industrial & Software Engineering | Data Analytics, AI and Process Improvement
         </p>
 
         <div className="mt-8 flex justify-center gap-3">
@@ -47,11 +47,12 @@ export default function Home() {
           <div>
             <h2 className="text-3xl font-semibold">About me</h2>
             <p className="mt-4 leading-relaxed text-gray-700">
-              I’m a software engineer and recent MSc graduate with a research background and a data-analysis internship. 
-              During my master’s, I developed my foundations in building and evaluating machine learning solutions, 
-              applying AI and data concepts to projects. Earlier, I collaborated as a research assistant while completing a BSc 
-              in Industrial Engineering. I’m now focused on applying this toolkit in the IT industry shipping 
-              reliable software and creating measurable impact.
+              I combine industrial engineering with software engineering and data analytics. I hold an MSc in
+              Software Engineering from the University of Europe for Applied Sciences in Berlin (2025) and a BSc in
+              Industrial Engineering from the Federal University of Pernambuco in Brazil (2021), where I also worked
+              as a research assistant. As a Data Analyst Intern at SRH Hochschulen, I built Tableau and Python
+              dashboards used by senior management. Based in Berlin, I am interested in consulting, audit and
+              technology roles where data, process improvement and clear communication create measurable impact.
             </p>
           </div>
 

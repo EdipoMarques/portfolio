@@ -1,13 +1,17 @@
 import { FaLinkedin, FaGithub } from "react-icons/fa";
 
-export const metadata = { title: "Contact | Édipo" };
+export const metadata = {
+  title: "Contact",
+  description:
+    "Contact Édipo Marques, industrial and software engineer based in Berlin, Germany — email, LinkedIn and GitHub.",
+};
 
 export default function ContactPage() {
   return (
     <main className="mx-auto max-w-3xl px-6 pt-20 pb-16 text-center">
       <h1 className="text-4xl font-bold">Contact</h1>
       <p className="mt-4 text-gray-700">
-        Feel free to reach out via email:{" "}
+        Based in Berlin, Germany. Feel free to reach out via email:{" "}
         <a href="mailto:edipomarquesl@gmail.com" className="text-blue-600 underline">
           edipomarquesl@gmail.com
         </a>

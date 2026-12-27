@@ -19,7 +19,7 @@ export const education: Education[] = [
     endISO: "2025-08-31",
     location: "Berlin, DE",
     highlights: [
-      "Thesis: Fake-news detection with NLP + LSTM (high accuracy).",
+      "Thesis: fake-news detection with NLP + LSTM, evaluated on a labeled news dataset.",
       "Focus on ML evaluation and applied AI.",
     ],
     link: "/posts/master-thesis-finished",
@@ -27,11 +27,12 @@ export const education: Education[] = [
   {
     id: "bsc",
     school: "Federal University of Pernambuco",
-    degree: "BSc in Production Engineering",
+    degree: "BSc in Industrial Engineering",
     startISO: "2015-02-01",
     endISO: "2021-12-01",
-    location: "Brazil",
+    location: "Caruaru, Brazil",
     highlights: [
+      "Focus on statistics, financial engineering, mathematical modeling and optimization.",
       "Research assistant during the program.",
     ],
   },
