@@ -50,9 +50,11 @@ export default function Home() {
               I combine industrial engineering with software engineering and data analytics. I hold an MSc in
               Software Engineering from the University of Europe for Applied Sciences in Berlin (2025) and a BSc in
               Industrial Engineering from the Federal University of Pernambuco in Brazil (2021), where I also worked
-              as a research assistant. As a Data Analyst Intern at SRH Hochschulen, I built Tableau and Python
-              dashboards used by senior management. Based in Berlin, I am interested in consulting, audit and
-              technology roles where data, process improvement and clear communication create measurable impact.
+              as a research assistant. Also as a Data Analyst Intern at SRH Hochschulen, in Berlin.  
+              Currently, I work in hospitality, leading a team and helping daily operations run
+              smoothly. I am passionate about technology and people, learning new tools, improving processes through
+              methodical analysis, and making things work better for everyone involved.
+               I truly believe clear communication create measurable impact.
             </p>
           </div>
 
