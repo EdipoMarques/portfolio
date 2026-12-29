@@ -58,7 +58,7 @@ export default function Home() {
             </p>
           </div>
 
-          {/* Recent Posts à direita, um pouco mais abaixo e mais largo */}
+          {/* Recent Post à direita, um pouco mais abaixo e mais largo */}
           <RecentPostsHome className="lg:pt-10" />
         </div>
       </section>
